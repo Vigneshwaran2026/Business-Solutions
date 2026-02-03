@@ -117,6 +117,24 @@ body {
   }
 }
 
+
+/* FIX CLICK ISSUE */
+.error-box {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-home {
+  position: relative;
+  z-index: 3;
+}
+
+/* Decorative glows should not block clicks */
+.error-404::before,
+.error-404::after {
+  pointer-events: none;
+}
+
   </style>
 </head>
 <body>
